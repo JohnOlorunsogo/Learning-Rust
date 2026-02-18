@@ -1,9 +1,9 @@
 fn main() {
-    let mut x: f64 = 5.0;
+    println!("Hello world");
 
-    println!("The value of x is {x}");
+    my_fun(100);
+}
 
-    x = 6.111;
-
-    println!("The value of x is {x}");
+fn my_fun(parm: i32) {
+    println!("Hello world from another function. The parameter passed is {parm}");
 }
